@@ -1,0 +1,6 @@
+{
+  "name": "CRITIQ.AI",
+  "description": "Don't just validate your ideas. Put them through hell. AI-powered Devil's Advocate, Idea Stress-Testing and Refinement Engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
